@@ -44,7 +44,7 @@ troubleshooting notes.
 | Inspect committed evidence | [Data dictionary](docs/data-dictionary.md) |
 | Regenerate everything | `python -m experiments.reproduce all` |
 
-The [project site](https://piyush314.github.io/gauge-floors/) mirrors the
+The [project site](https://piyushsao.org/gauge-floors/) mirrors the
 learning path and adds accessible explanations of every generated chart.
 
 ## Reproduce and verify

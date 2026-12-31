@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: python3 _site_urls.py
   render:
     - index.qmd
     - concepts.qmd
@@ -19,7 +20,8 @@ project:
 website:
   title: "Gauge Floors"
   description: "Reproducible experiments and tutorials for quantized matrix products."
-  site-url: https://piyush314.github.io/gauge-floors/
+  site-url: https://piyushsao.org/gauge-floors/
+  open-graph: true
   repo-url: https://github.com/piyush314/gauge-floors
   repo-actions: [issue]
   navbar:
@@ -52,6 +54,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     theme: [cosmo, assets/theme.scss]
     toc: true
     code-copy: true
